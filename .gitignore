@@ -1,0 +1,38 @@
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.swp
+*~
+.~*
+
+# ---- 矿工二进制与压缩包 ----
+krig-miner
+*.tar.gz
+*.tgz
+*.zip
+
+# ---- 日志 ----
+*.log
+logs/
+
+# ---- 敏感凭据 / 私钥 ----
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+*.pub
+.env
+.env.*
+*.local
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ---- 系统杂项 ----
+.DS_Store
+Thumbs.db
+desktop.ini

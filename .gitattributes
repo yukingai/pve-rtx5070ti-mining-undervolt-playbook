@@ -1,0 +1,7 @@
+# 强制 LF 换行，避免在 Windows 上编辑/提交后破坏 Linux 脚本
+*.sh      text eol=lf
+*.py      text eol=lf
+*.service text eol=lf
+*.md      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf

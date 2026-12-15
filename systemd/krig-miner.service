@@ -1,0 +1,18 @@
+[Unit]
+Description=Krig Miner - Kryptex Pearl (PRL) miner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# 开机等 5 秒, 等 NVIDIA 驱动与网络就绪 (直通卡枚举需要时间)
+ExecStartPre=/bin/sleep 5
+ExecStart=/root/miner/start_prl.sh
+WorkingDirectory=/root/miner
+# 挖矿进程崩溃 / 断网退避失败后自动拉起
+Restart=on-failure
+RestartSec=15
+User=root
+
+[Install]
+WantedBy=multi-user.target
